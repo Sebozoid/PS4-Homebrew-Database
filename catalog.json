@@ -1,6 +1,87 @@
 {
   "$schema": "./schema.json",
   "catalog_version": 1,
-  "updated_at": null,
-  "entries": []
+  "updated_at": "2026-12-28T01:31:00Z",
+  "entries": [
+    {
+      "id": "goldhen",
+      "name": "GoldHEN",
+      "category": "homebrew",
+      "version": "2.4b18",
+      "description": "A PS4 homebrew enabler with debug settings, remote package installation, rest mode and external HDD support, FTP and BinLoader services, plugins, and other system features. The official release notes list support through firmware 11.00 for this release.",
+      "author": "SiSTR0 and contributors",
+      "source_url": "https://github.com/GoldHEN/GoldHEN",
+      "minimum_firmware": "5.05",
+      "tested_firmware": [
+        "5.05",
+        "6.71",
+        "6.72",
+        "9.00",
+        "9.60",
+        "10.00",
+        "10.01",
+        "10.50",
+        "10.70",
+        "10.71",
+        "11.00"
+      ],
+      "distribution_rights": {
+        "status": "link-only",
+        "evidence_url": "https://github.com/GoldHEN/GoldHEN",
+        "notes": "Catalogue links to the official project only. No package binary is mirrored or redistributed."
+      },
+      "last_verified": "2026-12-28T01:31:00Z"
+    },
+    {
+      "id": "apollo-save-tool",
+      "name": "Apollo Save Tool",
+      "category": "utility",
+      "version": "2.4.0",
+      "description": "A standalone PS4 save-data utility for managing, exporting, importing, patching and resigning save files. The developer's README provides the official release download. Apollo's firmware support does not remove the need for a console capable of running homebrew.",
+      "author": "bucanero",
+      "source_url": "https://github.com/bucanero/apollo-ps4",
+      "distribution_rights": {
+        "status": "link-only",
+        "license": "GPL-3.0 (as identified by the upstream project)",
+        "evidence_url": "https://github.com/bucanero/apollo-ps4",
+        "notes": "This catalogue entry links to the upstream project. No package binary is mirrored or redistributed."
+      },
+      "last_verified": "2026-12-28T01:31:00Z"
+    },
+    {
+      "id": "ps4-hen",
+      "name": "PS4HEN",
+      "category": "homebrew",
+      "version": "2.2.0-beta",
+      "description": "A homebrew enabler for PlayStation 4. The upstream repository currently describes support from firmware 5.05 through 12.02. Check the project's release notes before using it; support for a firmware version is not implied beyond the published range.",
+      "author": "Scene Collective contributors",
+      "source_url": "https://github.com/Scene-Collective/ps4-hen",
+      "minimum_firmware": "5.05",
+      "tested_firmware": [
+        "5.05",
+        "12.02"
+      ],
+      "distribution_rights": {
+        "status": "link-only",
+        "evidence_url": "https://github.com/Scene-Collective/ps4-hen",
+        "notes": "Catalogue links to the upstream repository only. No package binary is mirrored or redistributed."
+      },
+      "last_verified": "2026-12-28T01:31:00Z"
+    },
+    {
+      "id": "mira-project",
+      "name": "Mira Project",
+      "category": "tool",
+      "version": "development",
+      "description": "An open-source homebrew platform and set of tools for jailbroken PS4 systems, including debugging and plugin capabilities. The upstream project describes itself as a development platform; consult its documentation for current firmware status and build instructions.",
+      "author": "OpenOrbis team and contributors",
+      "source_url": "https://github.com/OpenOrbis/mira-project",
+      "distribution_rights": {
+        "status": "link-only",
+        "evidence_url": "https://github.com/OpenOrbis/mira-project",
+        "notes": "Catalogue links to the upstream project only. No package binary is mirrored or redistributed."
+      },
+      "last_verified": "2026-12-28T01:31:00Z"
+    }
+  ]
 }
